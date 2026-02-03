@@ -1,3 +1,4 @@
+## O projeto foi implementado em python utilizando opencv para transformar a imagem da Lenna em escala de cinza e depois em preto e branco
 ```python
 import cv2
 import numpy as np
